@@ -1,11 +1,11 @@
 {
   "name": "bratlas",
   "version": "1.0.0",
-  "description": "bright rain atlas: wander away",
+  "description": "bright rain atlas: so there 😝",
   "main": "index.js",
   "scripts": {
     "start": "browser-sync start --server --watch --browser \"chrome\"",
-    "build": "copyfiles * -e 'node_modules/**/*' dist"
+    "build": "copyfiles * -e \"package*.json\" dist"
   },
   "author": "dp",
   "license": "ISC",
